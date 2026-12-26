@@ -1,1 +1,8 @@
 /dist/
+/fonts/
+/node_modules/
+.env
+# LinkedIn snapshots hold a copy of your profile data; keep them local.
+/linkedin/
+# Interview material you do not want published.
+/profile/private.md

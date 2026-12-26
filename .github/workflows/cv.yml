@@ -18,31 +18,41 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
       - name: Set up Typst
         uses: typst-community/setup-typst@v5
         with:
           typst-version: '0.15.1'
 
-      - name: Set up Fontist
-        uses: fontist/setup-fontist@v2
+      - name: Cache fonts
+        uses: actions/cache@v4
         with:
-          fontist-version: '3.0.10'
-          cache-dependency-path: fonts.yml
+          path: fonts
+          key: fonts-${{ hashFiles('scripts/setup.sh') }}
 
-      - name: Install font dependencies
-        run: fontist manifest install fonts.yml --accept-all-licenses --hide-licenses
-
-      - name: Compile CV with Typst
+      - name: Install dependencies and fonts
         run: |
-          mkdir -p dist
+          npm ci
+          npm run setup
+
+      - name: Test
+        run: npm test
+
+      - name: Build CV
+        run: |
           export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
-          typst compile --font-path "$HOME/.fontist/fonts" --ignore-system-fonts --pdf-standard ua-1 main.typ dist/main.pdf
+          npm run build
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
         with:
           name: cv-pdf
-          path: dist/main.pdf
+          path: dist/*.pdf
           if-no-files-found: error
 
   release:
@@ -64,7 +74,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
           RELEASE_TAG: cv-${{ github.run_number }}-${{ github.run_attempt }}
         run: |
-          gh release create "$RELEASE_TAG" main.pdf \
+          gh release create "$RELEASE_TAG" *.pdf \
             --target "$GITHUB_SHA" \
-            --title "Igor Bari CV — $RELEASE_TAG" \
+            --title "CV $RELEASE_TAG" \
             --notes "Compiled CV PDF for commit $GITHUB_SHA."
