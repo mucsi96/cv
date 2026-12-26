@@ -3,9 +3,9 @@
 The evidence base for the CV. Written by `/cv-interview` and `/cv-update`; edit freely by hand.
 Anything that must not be published goes in `profile/private.md` (gitignored), not here.
 
-Markers: `[stated]` said by the owner · `[measured: source]` number with origin · `[estimate]` a guess · `[open]` to be answered or checked
+Format and markers: `.claude/skills/cv-interview/references/notes-format.md`.
 
-## Open questions
+## Open items
 
 Found by reading the CV as migrated on 2026-12-26; no interview has taken place yet.
 
@@ -32,5 +32,7 @@ Next time start with: the current role at UBS.
 ## Outside the job
 
 ## Practical
+
+## Approved wording
 
 ## Leave out

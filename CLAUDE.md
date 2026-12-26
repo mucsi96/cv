@@ -5,7 +5,7 @@ One data file, two outputs: `cv.yaml` renders to the PDF CV (Typst) and maps to 
 ## Layout
 
 - `cv.yaml`: the only place CV content lives. Never put content in `.typ` files.
-- `profile/notes.md`: the evidence base from interviews. Everything in `cv.yaml` should be traceable to it or to the owner saying so. `profile/private.md` is gitignored, for anything that must not be published.
+- `profile/notes.md`: the evidence base from interviews. Everything in `cv.yaml` should be traceable to it or to the owner saying so. `profile/private.md`, `profile/private/` and `profile/never-say.txt` are gitignored: private context, shared documents, and terms that must never appear in the CV (`npm run validate` enforces the last).
 - `template.typ`, `cv.typ`: layout only.
 - `variants/<name>.yaml`: tailored copies of `cv.yaml` for one application.
 - `scripts/`: build, validation and LinkedIn tooling (Node, one dependency: `yaml`).
