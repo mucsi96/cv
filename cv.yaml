@@ -7,6 +7,8 @@ basics:
   last_name: Bari
   headline: "Full-Stack Software Engineer: Architecture and AI Solutions"
   location: Zürich, Switzerland
+  nationality: Hungarian (EU)
+  permit: Swiss permit B
   phone: "+41 79 821 53 70"
   email: mucsi96@gmail.com
   photo: assets/profile.jpg
@@ -19,9 +21,10 @@ basics:
       url: https://www.linkedin.com/in/mucsi
 
 summary: >
-  I am a software engineer at UBS in Zürich, working on both frontend and backend. Today I mostly work on architecture
-  and AI solutions for client advisors. I proposed microfrontends for the client advisor platform and led the working group
-  that introduced them. In my own time I run a Kubernetes platform for my apps and develop them with AI coding agents.
+  Full-stack software engineer with 14 years of experience, more than 10 of them in banking. At UBS in Zürich I do AI
+  research and design AI solutions for client advisors. I proposed microfrontends for the client advisor and e-banking area
+  and led the working group that introduced them. In my own time I run a Kubernetes platform for my apps and build them with
+  AI agents.
 
 # Optional LinkedIn-only overrides. When absent, LinkedIn gets `basics.headline` and `summary`.
 # linkedin:
@@ -35,14 +38,16 @@ experience:
     location: Zürich, Switzerland
     start: "2020-01"
     highlights:
-      - "Designing an AI solution for client advisors, currently in development: architecture, technology choices, hosting, and coordination with the data providers."
-      - Before that, built a Spring Boot and Kafka integration for data analytics on my own, now in production.
-      - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
-      - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
-      - Main maintainer of the guidebook for frontend developers, used across a division.
-      - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
+      - Proposed microfrontends for the client advisor and e-banking area and led a small working group that included e-banking and the CTO. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation. The client advisor platform uses it in production for about 30 components from other UBS teams, and 15 teams are now adopting it.
+      - "Doing AI research since November 2026: built two prototypes and now designing an interactive AI solution, currently in development. It uses client data to support client advisors with summaries and research, so they can work more efficiently. I work on the architecture, technology choices and hosting, and coordinate with the data providers."
+      - Built a Spring Boot and Kafka integration for data analytics on my own, in production for a solution with about 12,000 users.
+      - "Built React features for client advisors with the team, including client opportunities, notifications, calling, analytics, and embedded reports and dashboards."
       - Built GitLab CI pipelines shared across client advisor projects, and maintain them with the team.
-      - Organised a small AI workshop in 2025 on building AI solutions and using GitHub Copilot.
+      - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
+      - Main maintainer of the guidebook for frontend developers, used across a division.
+      - Conducted about 20 technical interviews; many of the candidates became colleagues.
+      - Organised a 2025 AI workshop for 6 people on AI solutions and GitHub Copilot.
+    stack: [React, TypeScript, Java, Spring Boot, Kafka, GitLab CI, OpenSpec, GitHub Copilot]
 
   - company: Credit Suisse (contract via Swisslinx)
     title: Frontend Developer
@@ -50,8 +55,7 @@ experience:
     start: "2018-10"
     end: "2019-12"
     highlights:
-      - Worked on the bank's trading platform.
-      - Built responsive and accessible React components based on the company style guide.
+      - Built responsive, accessible React components for the bank's trading platform.
       - Modernised the frontend tooling with Create React App, Babel and Jest, and trained developers in HTML and CSS.
 
   - company: UBS (contract via EPAM)
@@ -61,10 +65,11 @@ experience:
     end: "2018-09"
     highlights:
       - Worked in the team that built a new platform for client advisors and relationship managers.
-      - Built responsive and accessible React components based on the company style guide.
+      - Built responsive, accessible React components following the style guide.
       - Reviewed code, helped new developers get started and held technical interviews.
 
   - company: Planorama
+    compact: true
     title: Web Developer
     location: Budapest, Hungary
     start: "2016-01"
@@ -73,6 +78,7 @@ experience:
       - Worked on a microservice-based platform that automates planograms (shelf plans) in retail.
 
   - company: Elastic Wings
+    compact: true
     title: Full-Stack JavaScript Developer
     location: Budapest, Hungary
     start: "2015-07"
@@ -86,11 +92,11 @@ experience:
     start: "2013-07"
     end: "2015-07"
     highlights:
-      - Designed and developed a new checkout page for the international hotel booking site.
-      - Added credit card and Google Wallet payments.
+      - Designed and developed a new checkout page for the international hotel booking site, and added credit card and Google Wallet payments.
       - Introduced test-driven development and trained new developers.
 
   - company: R&R Software
+    compact: true
     title: Backend Web Developer
     location: Budapest, Hungary
     start: "2012-11"
@@ -99,6 +105,7 @@ experience:
       - Developed a billing system for banks, telecom companies and public utilities.
 
   - company: R-NET
+    compact: true
     title: Web Developer (part-time)
     location: Budapest, Hungary
     start: "2004-10"
@@ -140,7 +147,7 @@ languages:
   - name: Ukrainian
     level: native
   - name: English
-    level: daily working language
+    level: C1
   - name: German
     level: A2
 
@@ -176,8 +183,14 @@ projects:
     start: "2015-05"
     end: "2022-01"
     description: >
-      nightwatch-cucumber (end-to-end testing) and, with another main contributor, nightwatch-api, w3c-webdriver
-      and typescript-documentation. The first three are deprecated.
+      nightwatch-cucumber (end-to-end testing, 230 GitHub stars) and, with another main contributor, nightwatch-api
+      (about 7,400 npm downloads a month as of December 2026), w3c-webdriver and typescript-documentation. The first three
+      are deprecated.
+
+# PDF only: replaces the list below, which stays the source for LinkedIn.
+volunteering_summary: >
+  Four events through UBS since 2024: nature conservation with the Thurauen Nature Center, Wildnispark Zürich and WWF
+  Switzerland, and humanitarian mapping in OpenStreetMap.
 
 volunteering:
   - organization: Thurauen Nature Center / PanEco Foundation

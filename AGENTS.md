@@ -24,16 +24,17 @@ After changing content or layout: build, render the PDF to PNG (`pdftoppm -r 70 
 
 Dates are quoted strings: `"YYYY"`, `"YYYY-MM"` or `"YYYY-MM-DD"`. No `end` means present.
 
-- `basics`: `first_name`, `last_name`, `headline`, `location`, `phone`, `email`, `photo`, `links[] {label, text, url}`
+- `basics`: `first_name`, `last_name`, `headline`, `location`, `nationality`, `permit`, `phone`, `email`, `photo`, `links[] {label, text, url}`
 - `summary`: one short paragraph
 - `linkedin` (optional overrides): `headline`, `about`
-- `experience[]`: `company`, `title`, `location`, `start`, `end`, `summary`, `highlights[]`, `stack[]`, `linkedin_description` (override)
+- `experience[]`: `company`, `title`, `location`, `start`, `end`, `summary`, `highlights[]`, `stack[]`, `linkedin_description` (override), `compact` (PDF: company and title on one line)
 - `education[]`: `school`, `degree`, `location`, `start`, `end`, `notes`
 - `certifications[]`: `name`, `issuer`, `date` (PDF only; not part of the LinkedIn sync)
 - `skills[]`: `group`, `items[]`, `note`
 - `languages[]`: `name`, `level`
 - `projects[]`: `name`, `role`, `url`, `start`, `end`, `description`
 - `volunteering[]`: `organization`, `role`, `location`, `date` or `start`/`end`, `description`
+- `volunteering_summary` (optional): short text shown in the PDF instead of the `volunteering` list
 
 ## Content rules: a realistic CV, not a sales pitch
 
