@@ -1,0 +1,20 @@
+{
+  "name": "cv",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "node --test",
+    "linkedin:pull": "node scripts/linkedin/pull.mjs",
+    "linkedin:import": "node scripts/linkedin/import.mjs",
+    "linkedin:diff": "node scripts/linkedin/diff.mjs",
+    "linkedin:sheet": "node scripts/linkedin/sheet.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  }
+}

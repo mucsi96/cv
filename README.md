@@ -1,104 +1,106 @@
 # Igor Bari — CV
 
-A modular [Typst](https://typst.app/) CV with a self-contained template inspired
-by the original Awesome CV design: Source Sans body text, a thin/bold Roboto
-nameplate, monochrome ruled headings, and aligned skills and entry details.
+One data file, [`cv.yaml`](cv.yaml), is the source for both the PDF CV and the LinkedIn profile.
 
-## Build locally
-
-Install **Typst 0.15.1**, the version pinned in CI, from the
-[official releases](https://github.com/typst/typst/releases/tag/v0.15.1).
-Install **Fontist 3.0.10** with Ruby 3.2 or newer:
-
-```sh
-gem install fontist --version 3.0.10
-fontist update
+```
+profile/notes.md ──▶ cv.yaml ──▶ dist/Igor-Bari-CV.pdf      (Typst)
+ (interview evidence)    │
+                         └─────▶ dist/linkedin-sync.html    (diff against LinkedIn + paste sheet)
 ```
 
-Fetch the fonts declared in `fonts.yml`, then compile from the repository root:
+Download the latest PDF from the [Releases page](https://github.com/mucsi96/cv/releases/latest).
+
+## Quick start
+
+Needs Node 22+.
 
 ```sh
-fontist manifest install fonts.yml
-mkdir -p dist
-typst compile --font-path "$HOME/.fontist/fonts" --ignore-system-fonts --pdf-standard ua-1 main.typ dist/main.pdf
+npm install
+npm run setup     # pinned Typst 0.15.1 (if not installed) and Inter 4.1 into ./fonts
+npm run build     # validates cv.yaml, writes dist/Igor-Bari-CV.pdf
+npm run watch     # rebuild on change
+npm test
 ```
 
-Open `dist/main.pdf` in your PDF viewer. For automatic rebuilds while editing:
+## Working with OpenCode
+
+The repository ships skills in `.agents/skills/`. Open it in OpenCode and mention one in your prompt:
+
+| Skill | What it does |
+| --- | --- |
+| `@cv-interview` | Interviews you about your roles, knowledge and capabilities, records the evidence in `profile/notes.md`, then drafts `cv.yaml` from it. Resumable. |
+| `@cv-update` | Adds or changes one fact (new role, project, skill, phone number) with the minimum of questions. |
+| `@cv-review` | A sceptical read of the CV: unsupported claims, contradictions, filler, stale content, layout. |
+| `@cv-tailor` | Builds `variants/<name>.yaml` for one job posting by selecting and reordering true content, with an honest fit assessment. |
+| `@linkedin-sync` | Pulls your LinkedIn profile, diffs it against `cv.yaml`, reconciles, and produces the paste sheet. |
+
+The rules all of them follow are in [`AGENTS.md`](AGENTS.md): nothing invented, numbers need a source, your own contribution at its real size, plain words.
+
+## Editing by hand
+
+- `cv.yaml`: all content. The schema is listed in `AGENTS.md`; `npm run validate` checks it.
+- `template.typ`: layout, colours (`accent`, `ink`, `muted`) and typography. `cv.typ` is the entry point.
+- `assets/profile.jpg`: photo. Remove `basics.photo` from `cv.yaml` for a CV without one.
+- `variants/<name>.yaml`: tailored copies. Build with `npm run build -- --variant <name>`.
+
+## LinkedIn sync
+
+LinkedIn lets you **read** your own profile through an API, but offers no public API to **edit** it, and automating the website is against its User Agreement. So the sync is: pull automatically, diff automatically, paste the differences from a generated sheet.
 
 ```sh
-typst watch --font-path "$HOME/.fontist/fonts" --ignore-system-fonts --pdf-standard ua-1 main.typ dist/main.pdf
+npm run linkedin:pull      # or: npm run linkedin:import -- path/to/export.zip
+npm run linkedin:diff      # what differs, in both directions
+npm run linkedin:sheet     # dist/linkedin-sync.html: changed fields with Copy buttons and edit links
 ```
 
-## Font dependencies
+### One-time setup for `linkedin:pull`
 
-[`fonts.yml`](fonts.yml) is a standard Fontist manifest listing the Source Sans 3
-and Roboto styles used by the template. Fontist downloads them into its own
-font directory (`~/.fontist/fonts`), outside the repository. Re-running the
-install command reuses installed fonts. No font binaries are committed.
+This uses LinkedIn's Member Data Portability API, which LinkedIn offers to members in the EEA and Switzerland.
 
-Typst selects fonts by family name; it does not download fonts named in
-`set text(font: ...)`. Its documented `--font-path` option points it at the
-Fontist directory. Fontist catalogs `Source Sans 3 Light` and `Roboto Thin` as
-separate families, so the manifest lists them explicitly. Typst unifies these
-under the base family names and selects them by weight. `--ignore-system-fonts` avoids picking
-different fonts installed on the operating system.
+1. Create an app at <https://www.linkedin.com/developers/apps> (LinkedIn asks you to associate a company page; LinkedIn's documentation describes a default page for this purpose).
+2. On the app's **Products** tab, request **Member Data Portability API (Member)**.
+3. Open the [token generator](https://www.linkedin.com/developers/tools/oauth/token-generator), choose the app, tick the `r_dma_portability_self_serve` scope (LinkedIn's docs also call it `r_dma_portability_member`), and request a token.
+4. Put it in `.env` (gitignored):
 
-CI installs the same pinned Fontist version and manifest, and caches the fonts
-using `fontist/setup-fontist`. The manifest specifies families and styles, not
-exact font-file versions; after updating font dependencies, review the PDF for
-layout changes.
+   ```
+   LINKEDIN_ACCESS_TOKEN=...
+   ```
 
-The template needs no external Typst packages.
-PDF/UA-1 export checks document structure and image descriptions;
-the PDF includes selectable text, links, section bookmarks, and document metadata.
+Tokens expire after some weeks; repeat step 3 when `linkedin:pull` reports HTTP 401.
 
-The footer shows the build date. CI sets `SOURCE_DATE_EPOCH` to the commit
-timestamp for reproducible builds. To use the same timestamp locally, run
-`export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"` before compiling.
+The pull script was written from LinkedIn's published description of the API and tested against fixtures, not against a live account. If a section name is rejected, override the list with `LINKEDIN_DOMAINS=PROFILE,POSITIONS,...` and the API version with `LINKEDIN_API_VERSION`.
 
-## Edit the CV
+### Without the API
 
-- `main.typ`: personal details and section order.
-- `template.typ`: page layout, typography, header, footer, and reusable `entry` function.
-- `summary.typ`, `education.typ`, `skills.typ`, `experience.typ`,
-  `open-source.typ`, `volunteering.typ`: CV content.
-- `profile.jpg`: profile photo.
-- `fonts.yml`: font families and styles to install with Fontist.
+LinkedIn → Settings → Data privacy → **Get a copy of your data**. Download the archive when LinkedIn emails you, then:
 
-Use native headings, term lists, and bullet lists in section files. For an
-additional position or activity, copy an `entry` call and edit its organization,
-role, location, date, and optional bullet-list body. Short entries stay together
-across page breaks; page flow is automatic.
+```sh
+npm run linkedin:import -- ~/Downloads/Basic_LinkedInDataExport.zip
+```
 
-## Automated PDF builds and releases
+### LinkedIn-only wording
 
-The **Build and release CV** GitHub Actions workflow compiles the CV on pull
-requests and pushes to `master`. Each successful build uploads `main.pdf` as the
-`cv-pdf` workflow artifact, so it can be reviewed before merging.
+LinkedIn gets `basics.headline`, `summary` and each role's highlights as bullet text. Where LinkedIn should say something different, add an override in `cv.yaml` and the diff respects it:
 
-After a push to `master` (including a merged pull request), the workflow creates a
-GitHub release with `main.pdf` attached. Release tags use
-`cv-<run number>-<run attempt>`. The workflow can also be run manually from the
-Actions tab; manual runs on `master` publish a release too.
+```yaml
+linkedin:
+  headline: ...
+  about: |
+    ...
+experience:
+  - company: ...
+    linkedin_description: |
+      ...
+```
 
-Download the latest released PDF from the
-[Releases page](https://github.com/mucsi96/cv/releases/latest).
+Snapshots are stored in `linkedin/` and are gitignored.
 
-## Design references
+## CI and releases
 
-The template follows the official Typst guidance:
+The **Build and release CV** workflow tests and builds on pull requests and on pushes to `master`, and uploads the PDF as the `cv-pdf` artifact. Pushes to `master` also create a GitHub release (`cv-<run>-<attempt>`) with the PDF attached.
 
-- [Making a template](https://typst.app/docs/tutorial/making-a-template/):
-  separate content from styling and apply a template with a show rule.
-- [Accessibility guide](https://typst.app/docs/guides/accessibility/):
-  semantic headings and lists, document language and title, meaningful links,
-  image alt text, and tagged PDF export.
-- [Grid reference](https://typst.app/docs/reference/layout/grid/):
-  use grids for visual layout rather than misusing data tables.
-- [Setup Typst action](https://github.com/typst-community/setup-typst):
-  pin the compiler version and follow its Fontist integration example.
-- [Typst font discovery](https://typst.app/docs/reference/text/text/#parameters-font):
-  supply downloaded fonts through `--font-path`.
-- [Fontist manifests](https://github.com/fontist/fontist/blob/v3.0.10/docs/guide/manifests.md)
-  and [Setup Fontist](https://github.com/fontist/setup-fontist): declare font
-  requirements in YAML and install/cache them in CI.
+The PDF is exported as PDF/UA-1 (tagged, with document metadata and image descriptions). The footer shows the build month; CI sets `SOURCE_DATE_EPOCH` to the commit time so builds are reproducible.
+
+## Fonts
+
+[Inter](https://rsms.me/inter/) (SIL Open Font License), downloaded by `scripts/setup.sh` from its pinned GitHub release into `./fonts`. No font binaries are committed, and system fonts are ignored during the build.
