@@ -16,6 +16,7 @@ export function dataPath(variant) {
 const SECTIONS = {
   experience: { required: ['company', 'title', 'start'], dates: ['start', 'end'] },
   education: { required: ['school'], dates: ['start', 'end'] },
+  certifications: { required: ['name'], dates: ['date'] },
   skills: { required: ['group', 'items'], dates: [] },
   languages: { required: ['name'], dates: [] },
   projects: { required: ['name'], dates: ['start', 'end'] },
