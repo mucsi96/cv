@@ -41,7 +41,8 @@ experience:
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
       - Main maintainer of the guidebook for frontend developers, used across a division.
       - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
-      - Organised an AI workshop in 2025 on building AI-based solutions and using GitHub Copilot.
+      - Maintain GitLab CI pipelines with the team, shared across client advisor projects. Our applications run on Kubernetes and Azure.
+      - Organised a small AI workshop in 2025 on building AI solutions and using GitHub Copilot.
 
   - company: Credit Suisse (contract via Swisslinx)
     title: Frontend Developer
@@ -77,7 +78,7 @@ experience:
     start: "2015-07"
     end: "2015-12"
     highlights:
-      - Developed a microservice-based web shop for clothing and introduced end-to-end testing with Selenium.
+      - Developed a microservice-based clothing web shop and introduced Selenium tests.
 
   - company: Hotels.com (contract via EPAM)
     title: Frontend Web Developer
@@ -116,15 +117,12 @@ education:
   - school: Other university studies
     start: "2006"
     end: "2012"
-    notes: Transportation engineering (not completed) and nursing, with side jobs including gardening and paramedic work.
+    notes: Transportation engineering (not completed), with side jobs including gardening and paramedic work.
 
 certifications:
   - name: "Microsoft Certified: Azure Fundamentals"
     issuer: Microsoft
     date: "2024-10"
-  - name: UBS Certified Engineer
-    issuer: UBS
-    date: "2022-12"
 
 skills:
   - group: Frontend
