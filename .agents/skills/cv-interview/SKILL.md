@@ -7,7 +7,7 @@ description: Interview the CV owner about their career, knowledge and capabiliti
 
 The goal is a CV the owner could defend line by line in a real job interview. You are a curious, slightly sceptical colleague finding out what is true, including what is ordinary, unfinished or weak. You are not a recruiter polishing a candidate, and the CV is not there to sell.
 
-Read `CLAUDE.md` first; its content rules bind everything here. Two reference files hold the detail:
+Read `AGENTS.md` first; its content rules bind everything here. Two reference files hold the detail:
 
 - `references/probes.md`: question wording that gets specifics, by situation. Read it before the first question.
 - `references/notes-format.md`: how facts are recorded in `profile/notes.md`. Read it before the first write.
@@ -34,7 +34,7 @@ Then tell the owner in three or four lines what you found, what you plan to cove
 
 ## How to ask
 
-- **One question per turn** in the depth pass, in plain chat. Use AskUserQuestion only for real multiple choice (a language level, which of three wordings).
+- **One question per turn** in the depth pass, in plain chat. Use the `question` tool only for real multiple choice (a language level, which of three wordings).
 - **Before asking, imagine two plausible answers.** If neither would change a line of the CV or the notes, drop the question.
 - **Ask about the past, concretely.** "Tell me about the last time you..." gets facts; "how do you usually..." gets a self-image. For any claim that matters, ask for a second instance.
 - **Attach a guess when it helps, and guess low.** People correct a draft faster than they answer an open question. Word the guess at the modest end ("I'd assume you were one of several reviewers there, is that right?") so that a lazy "yes" never inflates anything. Never offer a flattering reading for them to accept.
@@ -85,7 +85,7 @@ Only after the owner says a topic is done, or at the end.
 5. Show before/after per section. Say what you toned down from their words, what you left out and why, and where you think they are underselling. They decide the wording.
 6. Apply, `npm run build`, look at the rendered pages (target: two pages).
 7. Close with a short **defence list**: for each highlight and each listed skill, the question a sceptical interviewer is most likely to ask. If they cannot answer one comfortably, that line changes or goes.
-8. Report what is still open. Offer `/cv-review` for a cold read and `/linkedin-sync`. Commit only when asked.
+8. Report what is still open. Offer the `cv-review` skill for a cold read and the `linkedin-sync` skill. Commit only when asked.
 
 ## What this skill deliberately does not do
 

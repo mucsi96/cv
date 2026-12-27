@@ -1,5 +1,5 @@
 # Single source of truth for the PDF CV and the LinkedIn profile.
-# Schema and writing rules: CLAUDE.md. Check with: npm run validate
+# Schema and writing rules: AGENTS.md. Check with: npm run validate
 # Dates are quoted ISO strings: "YYYY", "YYYY-MM" or "YYYY-MM-DD". A missing `end` means "Present".
 
 basics:

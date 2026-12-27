@@ -5,7 +5,7 @@ description: Critically review the CV for accuracy, inflated or empty wording, i
 
 # CV review
 
-Read `CLAUDE.md`, `cv.yaml` and `profile/notes.md`. Run `npm run build`, render the PDF to PNG and read the pages as images, the way a reader meets them.
+Read `AGENTS.md`, `cv.yaml` and `profile/notes.md`. Run `npm run build`, render the PDF to PNG and read the pages as images, the way a reader meets them.
 
 Review as an experienced engineer who interviews candidates and has twenty CVs to get through. Report findings; do not rewrite the CV unasked.
 
@@ -24,7 +24,7 @@ Review as an experienced engineer who interviews candidates and has twenty CVs t
 
 **Substance**
 - Lines that say nothing checkable ("worked on the platform", "participated in meetings"). For each, name the question an interviewer would ask.
-- Sales language and filler (the list in `CLAUDE.md` rule 5, plus anything in that spirit).
+- Sales language and filler (the list in `AGENTS.md` rule 5, plus anything in that spirit).
 - Recent roles thinner than old ones. Skills the reader cannot place in any role. Technologies that date the CV.
 - What a reader would expect and not find: scale, team size, the owner's own part, what the current role actually involves.
 
@@ -37,4 +37,4 @@ Review as an experienced engineer who interviews candidates and has twenty CVs t
 
 Lead with a three-line verdict: how honest and how useful the CV is as it stands. Then findings ordered by importance, each with the exact line quoted, what is wrong, and either a fix that uses only known facts or the question that must be answered first. Separate "can fix now from the notes" from "needs the owner's answer". Do not pad with praise; one line on what already works is enough.
 
-Then offer: apply the fixes that need no new facts, or run `/cv-interview` on the open questions.
+Then offer: apply the fixes that need no new facts, or run the `cv-interview` skill on the open questions.

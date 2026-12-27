@@ -22,23 +22,23 @@ npm run watch     # rebuild on change
 npm test
 ```
 
-## Working with Claude Code
+## Working with OpenCode
 
-The repository ships skills in `.claude/skills/`. Open it in Claude Code and type:
+The repository ships skills in `.agents/skills/`. Open it in OpenCode and mention one in your prompt:
 
-| Command | What it does |
+| Skill | What it does |
 | --- | --- |
-| `/cv-interview` | Interviews you about your roles, knowledge and capabilities, records the evidence in `profile/notes.md`, then drafts `cv.yaml` from it. Resumable. |
-| `/cv-update` | Adds or changes one fact (new role, project, skill, phone number) with the minimum of questions. |
-| `/cv-review` | A sceptical read of the CV: unsupported claims, contradictions, filler, stale content, layout. |
-| `/cv-tailor` | Builds `variants/<name>.yaml` for one job posting by selecting and reordering true content, with an honest fit assessment. |
-| `/linkedin-sync` | Pulls your LinkedIn profile, diffs it against `cv.yaml`, reconciles, and produces the paste sheet. |
+| `@cv-interview` | Interviews you about your roles, knowledge and capabilities, records the evidence in `profile/notes.md`, then drafts `cv.yaml` from it. Resumable. |
+| `@cv-update` | Adds or changes one fact (new role, project, skill, phone number) with the minimum of questions. |
+| `@cv-review` | A sceptical read of the CV: unsupported claims, contradictions, filler, stale content, layout. |
+| `@cv-tailor` | Builds `variants/<name>.yaml` for one job posting by selecting and reordering true content, with an honest fit assessment. |
+| `@linkedin-sync` | Pulls your LinkedIn profile, diffs it against `cv.yaml`, reconciles, and produces the paste sheet. |
 
-The rules all of them follow are in [`CLAUDE.md`](CLAUDE.md): nothing invented, numbers need a source, your own contribution at its real size, plain words.
+The rules all of them follow are in [`AGENTS.md`](AGENTS.md): nothing invented, numbers need a source, your own contribution at its real size, plain words.
 
 ## Editing by hand
 
-- `cv.yaml`: all content. The schema is listed in `CLAUDE.md`; `npm run validate` checks it.
+- `cv.yaml`: all content. The schema is listed in `AGENTS.md`; `npm run validate` checks it.
 - `template.typ`: layout, colours (`accent`, `ink`, `muted`) and typography. `cv.typ` is the entry point.
 - `assets/profile.jpg`: photo. Remove `basics.photo` from `cv.yaml` for a CV without one.
 - `variants/<name>.yaml`: tailored copies. Build with `npm run build -- --variant <name>`.

@@ -5,7 +5,7 @@ description: Create a tailored variant of the CV for one specific job posting or
 
 # CV tailor
 
-Tailoring means choosing and ordering what is already true. It never means adding. Read `CLAUDE.md` first.
+Tailoring means choosing and ordering what is already true. It never means adding. Read `AGENTS.md` first.
 
 1. Get the posting (pasted text or a file). Extract what it actually asks for: must-haves, nice-to-haves, the work itself, seniority, language and location requirements.
 2. Compare with `cv.yaml` and `profile/notes.md`. Give the owner a fit assessment before producing anything:

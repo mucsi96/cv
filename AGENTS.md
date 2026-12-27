@@ -9,7 +9,7 @@ One data file, two outputs: `cv.yaml` renders to the PDF CV (Typst) and maps to 
 - `template.typ`, `cv.typ`: layout only.
 - `variants/<name>.yaml`: tailored copies of `cv.yaml` for one application.
 - `scripts/`: build, validation and LinkedIn tooling (Node, one dependency: `yaml`).
-- `.claude/skills/`: `cv-interview`, `cv-update`, `cv-review`, `cv-tailor`, `linkedin-sync`.
+- `.agents/skills/`: `cv-interview`, `cv-update`, `cv-review`, `cv-tailor`, `linkedin-sync`.
 
 ## Commands
 

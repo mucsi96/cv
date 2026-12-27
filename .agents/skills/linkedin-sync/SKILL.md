@@ -21,7 +21,7 @@ Say this once, briefly, if the owner expects a push button.
 2. **Diff.** `npm run linkedin:diff`. A snapshot older than a few days gets a warning from you.
 3. **Reconcile each difference with the owner.** `cv.yaml` is the source of truth, but LinkedIn is sometimes the fresher one (a new title added there first). For each finding decide together:
    - cv.yaml is right → goes on the paste sheet
-   - LinkedIn is right → update `cv.yaml` (content rules in `CLAUDE.md` apply; a fact from LinkedIn the notes do not know is recorded in `profile/notes.md` after the owner confirms it)
+   - LinkedIn is right → update `cv.yaml` (content rules in `AGENTS.md` apply; a fact from LinkedIn the notes do not know is recorded in `profile/notes.md` after the owner confirms it)
    - both are fine but meant to differ (LinkedIn's About is often longer and first-person; the headline may carry keywords) → store the LinkedIn wording under `linkedin.headline`, `linkedin.about` or a role's `linkedin_description`, so the diff goes quiet
    - only on LinkedIn and unwanted → the owner removes it there
    Group trivial findings (punctuation, a location spelling) into one question. Skills: LinkedIn usually holds many more; ask whether to prune LinkedIn or accept the extras, do not add them all to the CV.

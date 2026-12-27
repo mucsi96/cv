@@ -1,9 +1,9 @@
 # Profile notes
 
-The evidence base for the CV. Written by `/cv-interview` and `/cv-update`; edit freely by hand.
+The evidence base for the CV. Written by the `cv-interview` skill and the `cv-update` skill; edit freely by hand.
 Anything that must not be published goes in `profile/private.md` (gitignored), not here.
 
-Format and markers: `.claude/skills/cv-interview/references/notes-format.md`.
+Format and markers: `.agents/skills/cv-interview/references/notes-format.md`.
 
 ## Open items
 
