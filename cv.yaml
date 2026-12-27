@@ -36,11 +36,12 @@ experience:
     start: "2020-01"
     highlights:
       - "Designing an AI solution for client advisors, currently being built as an MVP: architecture, technology choices, hosting, and coordination with the data providers."
-      - Before that, developed an integration with Spring Boot and Kafka that sends data to the data warehouse for analytics, as part of a solution for sending out opportunities.
+      - Before that, built a Spring Boot and Kafka integration on my own, now in production. It sends data to the data warehouse for analytics, for a solution that sends out opportunities.
       - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
       - Main maintainer of the guidebook for frontend developers, used across a division.
       - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
+      - Organised an AI workshop in 2025 on building AI-based solutions and using GitHub Copilot.
 
   - company: Credit Suisse (contract via Swisslinx)
     title: Frontend Developer
@@ -53,7 +54,7 @@ experience:
       - Modernised the frontend tooling with Create React App, Babel and Jest, and trained developers in HTML and CSS.
 
   - company: UBS (contract via EPAM)
-    title: Frontend Developer
+    title: Senior Software Engineer
     location: Budapest, Hungary – Zürich, Switzerland
     start: "2016-06"
     end: "2018-09"
@@ -68,10 +69,10 @@ experience:
     start: "2016-01"
     end: "2016-03"
     highlights:
-      - Worked on a microservice-based platform that automates shelf plans (planograms) for retailers.
+      - Worked on a microservice-based platform that automates planograms (shelf plans) in retail.
 
   - company: Elastic Wings
-    title: Web Developer
+    title: Full-Stack JavaScript Developer
     location: Budapest, Hungary
     start: "2015-07"
     end: "2015-12"
@@ -97,7 +98,7 @@ experience:
       - Developed a billing system for banks, telecom companies and public utilities.
 
   - company: R-NET
-    title: Web Developer
+    title: Web Developer (part-time)
     location: Budapest, Hungary
     start: "2004-10"
     end: "2006-08"
@@ -106,7 +107,7 @@ experience:
 
 education:
   - school: Eötvös Loránd University (ELTE)
-    degree: BSc in Computer Science and Engineering
+    degree: BSc in Computer Science
     location: Budapest, Hungary
     start: "2013-09"
     end: "2017-07"
@@ -115,7 +116,7 @@ education:
   - school: Other university studies
     start: "2006"
     end: "2012"
-    notes: Transportation engineering and nursing, with side jobs including gardening and paramedic work.
+    notes: Transportation engineering (not completed) and nursing, with side jobs including gardening and paramedic work.
 
 certifications:
   - name: "Microsoft Certified: Azure Fundamentals"
@@ -159,7 +160,7 @@ projects:
     start: "2026-04"
     description: >
       Single-node Kubernetes (k3s) cluster that hosts my own apps, defined in Terraform with my own modules and Helm charts.
-      Sign-in runs through Microsoft Entra; state and secrets are kept in Azure.
+      Sign-in uses Microsoft Entra; state and secrets are in Azure.
 
   - name: learn-language
     url: https://github.com/mucsi96/learn-language
@@ -177,8 +178,8 @@ projects:
     start: "2015-05"
     end: "2022-01"
     description: >
-      nightwatch-cucumber (end-to-end testing) and, together with another main contributor, nightwatch-api, w3c-webdriver
-      and typescript-documentation. The first three are now deprecated.
+      nightwatch-cucumber (end-to-end testing) and, with another main contributor, nightwatch-api, w3c-webdriver
+      and typescript-documentation. The first three are deprecated.
 
 volunteering:
   - organization: Thurauen Nature Center / PanEco Foundation
