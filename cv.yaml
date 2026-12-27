@@ -41,7 +41,7 @@ experience:
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
       - Main maintainer of the guidebook for frontend developers, used across a division.
       - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
-      - Maintain GitLab CI pipelines with the team, shared across client advisor projects. Our applications run on Kubernetes and Azure.
+      - Built GitLab CI pipelines shared across client advisor projects, and maintain them with the team. Our applications run on Kubernetes and Azure.
       - Organised a small AI workshop in 2025 on building AI solutions and using GitHub Copilot.
 
   - company: Credit Suisse (contract via Swisslinx)
