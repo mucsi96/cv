@@ -35,7 +35,7 @@ experience:
     location: Zürich, Switzerland
     start: "2020-01"
     highlights:
-      - "Designing an AI solution for client advisors, currently being built as an MVP: architecture, technology choices, hosting, and coordination with the data providers."
+      - "Designing an AI solution for client advisors, currently in development: architecture, technology choices, hosting, and coordination with the data providers."
       - Before that, built a Spring Boot and Kafka integration for data analytics on my own, now in production.
       - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
@@ -60,7 +60,7 @@ experience:
     start: "2016-06"
     end: "2018-09"
     highlights:
-      - Worked in the team that built the Client Advisor Workbench, a new platform for client advisors and relationship managers.
+      - Worked in the team that built a new platform for client advisors and relationship managers.
       - Built responsive and accessible React components based on the company style guide.
       - Reviewed code, helped new developers get started and held technical interviews.
 
