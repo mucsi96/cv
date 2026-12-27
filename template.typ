@@ -31,7 +31,7 @@
   grid(
     columns: (gutter, 1fr),
     column-gutter: gap,
-    text(size: 8pt, fill: muted, left),
+    text(size: 8.8pt, fill: muted, left),
     body,
   ),
 )
@@ -53,8 +53,8 @@
       column-gutter: 10pt,
       row-gutter: 4.5pt,
       align: (left, right),
-      text(size: 10pt, weight: "semibold", title),
-      text(size: 8pt, fill: muted, item.at("location", default: "")),
+      text(size: 10.8pt, weight: "semibold", title),
+      text(size: 8.8pt, fill: muted, item.at("location", default: "")),
       ..if subtitle != none { (grid.cell(colspan: 2, text(weight: "medium", fill: accent, subtitle)),) },
     )
     if body != none {
@@ -69,16 +69,19 @@
 #let header(basics) = {
   let name = basics.first_name + " " + basics.last_name
   let primary = ()
+  let contact = ()
   if "location" in basics { primary.push([#basics.location]) }
-  if "email" in basics { primary.push(link("mailto:" + basics.email, basics.email)) }
-  if "phone" in basics { primary.push(link("tel:" + basics.phone.replace(" ", ""), basics.phone)) }
-  let links = basics.at("links", default: ()).map(item => link(item.url, item.at("text", default: item.label)))
+  if "nationality" in basics { primary.push([#basics.nationality]) }
+  if "permit" in basics { primary.push([#basics.permit]) }
+  if "email" in basics { contact.push(link("mailto:" + basics.email, basics.email)) }
+  if "phone" in basics { contact.push(link("tel:" + basics.phone.replace(" ", ""), basics.phone)) }
+  let links = contact + basics.at("links", default: ()).map(item => link(item.url, item.at("text", default: item.label)))
   let dot = [#h(5pt)·#h(5pt)]
   let details = {
     title(name)
     text(size: 11.5pt, weight: "medium", fill: accent, basics.headline)
     v(9pt, weak: true)
-    set text(size: 8.3pt, fill: muted)
+    set text(size: 9.2pt, fill: muted)
     set par(leading: 0.62em, justify: false)
     (primary.join(dot), links.join(dot)).filter(line => line != none).join(linebreak())
   }
@@ -103,7 +106,7 @@
   let name = basics.first_name + " " + basics.last_name
 
   set document(title: name + " — CV", author: name, keywords: (basics.headline,))
-  set text(font: "Inter", size: 8.8pt, fill: ink, lang: data.at("lang", default: "en"))
+  set text(font: "Inter", size: 10pt, fill: ink, lang: data.at("lang", default: "en"))
   set par(leading: 0.58em, spacing: 0.7em)
   set page(
     paper: "a4",
@@ -133,17 +136,6 @@
     section("Profile", pad(right: 12mm, par(leading: 0.68em, data.summary.trim())))
   }
 
-  if data.at("experience", default: ()).len() > 0 {
-    section("Experience", for job in data.experience {
-      let has-highlights = job.at("highlights", default: ()).len() > 0
-      entry(job, title: job.company, subtitle: job.title, body: {
-        if "summary" in job { par(job.summary.trim()) }
-        if has-highlights { bullets(job.highlights) }
-        if "stack" in job { text(size: 8pt, fill: muted, job.stack.join(" · ")) }
-      })
-    })
-  }
-
   if data.at("skills", default: ()).len() + data.at("languages", default: ()).len() > 0 {
     section("Skills", block(breakable: false, {
       for group in data.at("skills", default: ()) {
@@ -159,6 +151,19 @@
         }).join(" · "))
       }
     }))
+  }
+
+  if data.at("experience", default: ()).len() > 0 {
+    section("Experience", for job in data.experience {
+      let has-highlights = job.at("highlights", default: ()).len() > 0
+      let compact = job.at("compact", default: false)
+      let name = if compact [#job.company #text(weight: "medium", fill: accent)[· #job.title]] else { job.company }
+      entry(job, title: name, subtitle: if compact { none } else { job.title }, body: {
+        if "summary" in job { par(job.summary.trim()) }
+        if has-highlights { bullets(job.highlights) }
+        if "stack" in job { text(size: 9pt, fill: muted, job.stack.join(" · ")) }
+      })
+    })
   }
 
   if data.at("education", default: ()).len() > 0 {
@@ -188,7 +193,9 @@
     })
   }
 
-  if data.at("volunteering", default: ()).len() > 0 {
+  if "volunteering_summary" in data {
+    section("Volunteering", par(data.volunteering_summary.trim()))
+  } else if data.at("volunteering", default: ()).len() > 0 {
     section("Volunteering", for item in data.volunteering {
       entry(item, title: item.organization, subtitle: item.at("role", default: none),
         body: if "description" in item { par(item.description.trim()) })
