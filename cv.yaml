@@ -36,7 +36,7 @@ experience:
     start: "2020-01"
     highlights:
       - "Designing an AI solution for client advisors, currently being built as an MVP: architecture, technology choices, hosting, and coordination with the data providers."
-      - Before that, developed an integration with Spring Boot and Kafka that sends data to the data warehouse for analytics, as part of a solution for sending out opportunities.
+      - Before that, built a Spring Boot and Kafka integration on my own. It runs in production and sends data to the data warehouse for analytics, as part of a solution for sending out opportunities.
       - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
       - Main maintainer of the guidebook for frontend developers, used across a division.
@@ -53,7 +53,7 @@ experience:
       - Modernised the frontend tooling with Create React App, Babel and Jest, and trained developers in HTML and CSS.
 
   - company: UBS (contract via EPAM)
-    title: Frontend Developer
+    title: Senior Software Engineer
     location: Budapest, Hungary – Zürich, Switzerland
     start: "2016-06"
     end: "2018-09"
