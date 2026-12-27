@@ -97,7 +97,7 @@ Snapshots are stored in `linkedin/` and are gitignored.
 
 ## CI and releases
 
-The **Build and release CV** workflow tests and builds on pull requests and on pushes to `master`, and uploads the PDF as the `cv-pdf` artifact. Pushes to `master` also create a GitHub release (`cv-<run>-<attempt>`) with the PDF attached.
+The **Build and release CV** workflow tests and builds on pull requests and on pushes to `main`, and uploads the PDF as the `cv-pdf` artifact. Pushes to `main` also create a GitHub release (`cv-<run>-<attempt>`) with the PDF attached.
 
 The PDF is exported as PDF/UA-1 (tagged, with document metadata and image descriptions). The footer shows the build month; CI sets `SOURCE_DATE_EPOCH` to the commit time so builds are reproducible.
 
