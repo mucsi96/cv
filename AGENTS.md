@@ -29,6 +29,7 @@ Dates are quoted strings: `"YYYY"`, `"YYYY-MM"` or `"YYYY-MM-DD"`. No `end` mean
 - `linkedin` (optional overrides): `headline`, `about`
 - `experience[]`: `company`, `title`, `location`, `start`, `end`, `summary`, `highlights[]`, `stack[]`, `linkedin_description` (override)
 - `education[]`: `school`, `degree`, `location`, `start`, `end`, `notes`
+- `certifications[]`: `name`, `issuer`, `date` (PDF only; not part of the LinkedIn sync)
 - `skills[]`: `group`, `items[]`, `note`
 - `languages[]`: `name`, `level`
 - `projects[]`: `name`, `role`, `url`, `start`, `end`, `description`

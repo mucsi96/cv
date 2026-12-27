@@ -168,8 +168,17 @@
     })
   }
 
+  if data.at("certifications", default: ()).len() > 0 {
+    section("Certifications", for item in data.certifications {
+      row(below: 6pt, pad(top: 0.6pt, fmt-period(item)), {
+        item.name
+        if "issuer" in item { text(fill: muted, [ (#item.issuer)]) }
+      })
+    })
+  }
+
   if data.at("projects", default: ()).len() > 0 {
-    section("Open source", for project in data.projects {
+    section("Projects", for project in data.projects {
       entry(
         project,
         title: if "url" in project { link(project.url, project.name) } else { project.name },

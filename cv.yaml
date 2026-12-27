@@ -5,7 +5,7 @@
 basics:
   first_name: Igor
   last_name: Bari
-  headline: Senior Frontend Developer
+  headline: "Full-Stack Software Engineer: Architecture and AI Solutions"
   location: Zürich, Switzerland
   phone: "+41 79 821 53 70"
   email: mucsi96@gmail.com
@@ -19,9 +19,9 @@ basics:
       url: https://www.linkedin.com/in/mucsi
 
 summary: >
-  I am very passionate about new technologies and creating high quality software solutions.
-  I love solving complex technical problems and work with other smart engineers, collaborate
-  and create great software products together.
+  I am a software engineer at UBS in Zürich, working on both frontend and backend. Today I mostly work on architecture
+  and AI solutions for client advisors. I proposed microfrontends for the client advisor platform and led the working group
+  that introduced them. In my own time I run a Kubernetes platform for my apps and develop them with AI coding agents.
 
 # Optional LinkedIn-only overrides. When absent, LinkedIn gets `basics.headline` and `summary`.
 # linkedin:
@@ -31,45 +31,44 @@ summary: >
 
 experience:
   - company: UBS
-    title: Senior Software Engineer
+    title: IT Software Engineer (Associate Director)
     location: Zürich, Switzerland
     start: "2020-01"
     highlights:
-      - Developing Client Advisor Workbench Platform.
-      - Leading small team of developers.
-      - Participating on UX design meetings and technology working groups.
-      - Driving architecture discussions and creating blueprints.
-      - Ramping-up newcomers and doing technical interviews.
+      - "Designing an AI solution for client advisors, currently being built as an MVP: architecture, technology choices, hosting, and coordination with the data providers."
+      - Before that, developed an integration with Spring Boot and Kafka that sends data to the data warehouse for analytics, as part of a solution for sending out opportunities.
+      - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
+      - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
+      - Main maintainer of the guidebook for frontend developers, used across a division.
+      - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
 
-  - company: Credit Suisse
-    title: Senior Frontend Developer
+  - company: Credit Suisse (contract via Swisslinx)
+    title: Frontend Developer
     location: Zürich, Switzerland
     start: "2018-10"
     end: "2019-12"
     highlights:
-      - Worked on the trading platform for major Swiss bank.
-      - Created responsive and accessible React components based on company style guide.
-      - Improved the tooling, development stack and development experience by including the latest technologies like react-create-app, Babel, Jest, CSS Grid.
-      - Provided help and trainings for developers in CSS and HTML.
+      - Worked on the bank's trading platform.
+      - Built responsive and accessible React components based on the company style guide.
+      - Modernised the frontend tooling with Create React App, Babel and Jest, and trained developers in HTML and CSS.
 
-  - company: UBS
-    title: Senior Frontend Developer
+  - company: UBS (contract via EPAM)
+    title: Frontend Developer
     location: Budapest, Hungary – Zürich, Switzerland
     start: "2016-06"
     end: "2018-09"
     highlights:
-      - Created company wide used responsive and accessible React components based on company style guide for one of the largest Swiss banks.
-      - Designed and implemented a robust platform for client advisers and relationship managers.
-      - Handled the collaboration between teams in open-source manner.
-      - Ramped-up newcomers and did technical interviews.
+      - Worked in the team that built the Client Advisor Workbench, a new platform for client advisors and relationship managers.
+      - Built responsive and accessible React components based on the company style guide.
+      - Reviewed code, helped new developers get started and held technical interviews.
 
   - company: Planorama
-    title: Senior Web Developer
+    title: Web Developer
     location: Budapest, Hungary
     start: "2016-01"
     end: "2016-03"
     highlights:
-      - Worked on planogram automation platform for retailers build on micro-services architecture.
+      - Worked on a microservice-based platform that automates shelf plans (planograms) for retailers.
 
   - company: Elastic Wings
     title: Web Developer
@@ -77,19 +76,17 @@ experience:
     start: "2015-07"
     end: "2015-12"
     highlights:
-      - Created a micro-service based, highly scalable web-shop for clothing and accessories.
-      - Introduced Selenium based end-to-end testing.
+      - Developed a microservice-based web shop for clothing and introduced end-to-end testing with Selenium.
 
-  - company: Hotels.com
+  - company: Hotels.com (contract via EPAM)
     title: Frontend Web Developer
     location: Budapest, Hungary
     start: "2013-07"
     end: "2015-07"
     highlights:
-      - Designed the architecture and developed from scratch the checkout page of mainstream global online hotel booking website.
-      - Introduced credit card and Google Wallet as payment systems for the site.
-      - Introduced test driven development and increased the unit test coverage by 80%.
-      - Trained two newcomer developers.
+      - Designed and developed a new checkout page for the international hotel booking site.
+      - Added credit card and Google Wallet payments.
+      - Introduced test-driven development and trained new developers.
 
   - company: R&R Software
     title: Backend Web Developer
@@ -97,7 +94,7 @@ experience:
     start: "2012-11"
     end: "2013-07"
     highlights:
-      - Developed a billing system for banking, telecommunication and public provider companies.
+      - Developed a billing system for banks, telecom companies and public utilities.
 
   - company: R-NET
     title: Web Developer
@@ -105,57 +102,83 @@ experience:
     start: "2004-10"
     end: "2006-08"
     highlights:
-      - Developed an administration platform for Hungarian ministry of rural development.
+      - Developed an administration platform for the Hungarian ministry of rural development.
 
 education:
-  - school: Eötvös Loránd Tudományegyetem
-    degree: B.S. in Computer Science and Engineering
+  - school: Eötvös Loránd University (ELTE)
+    degree: BSc in Computer Science and Engineering
     location: Budapest, Hungary
     start: "2013-09"
     end: "2017-07"
+    notes: Evening programme alongside work.
+
+  - school: Other university studies
+    start: "2006"
+    end: "2012"
+    notes: Transportation engineering and nursing, with side jobs including gardening and paramedic work.
+
+certifications:
+  - name: "Microsoft Certified: Azure Fundamentals"
+    issuer: Microsoft
+    date: "2024-10"
+  - name: UBS Certified Engineer
+    issuer: UBS
+    date: "2022-12"
 
 skills:
-  - group: Front-end
-    note: 8 years in total
-    items: [React, Angular, HTML5, CSS3, LESS, SASS, CSS Modules, Webpack, Jest, Babel]
-  - group: Back-end
-    note: 4 years in total
-    items: [Spring, Node.js, Koa, Express, REST API, SQL, GraphQL, MongoDB, Redis, RabbitMQ]
-  - group: Programming
-    items: [JavaScript, TypeScript, Java]
-  - group: DevOps
-    items: [GitLab, GitHub, Jenkins, Docker, Kubernetes, Ansible]
+  - group: Frontend
+    items: [React, TypeScript, JavaScript, HTML, CSS, CSS Modules]
+  - group: Backend
+    items: [Java, Spring, Node.js]
+  - group: Platform
+    items: [Kubernetes, Helm, Docker, Terraform, Azure, GitLab CI, GitHub Actions]
+  - group: AI tooling
+    items: [Building agents and skills, OpenSpec, GitHub Copilot]
 
 languages:
   - name: Hungarian
-  - name: English
+    level: native
   - name: Ukrainian
+    level: native
+  - name: English
+    level: daily working language
   - name: German
-    level: beginner
+    level: A2
 
 projects:
-  - name: training-log-pro
-    role: Maintainer
-    start: "2022-06"
-    description: Training Log tracker for own use.
-
-  - name: typescript-documentation
-    role: Maintainer
-    start: "2019-11"
-    description: Generate markdown API documentation directly from TypeScript source code.
-
-  - name: w3c-webdriver
-    role: Maintainer
-    start: "2017-03"
+  - name: software-factory
+    url: https://github.com/mucsi96/software-factory
+    start: "2026-12"
     description: >
-      Very minimal future proof JavaScript bindings that conform to the W3C WebDriver standard,
-      which specifies a remote control protocol for web browsers.
+      Orchestrator in TypeScript that runs AI coding agents in small steps, each checked before it is merged. I designed
+      the process and the checks; the agents write most of the code. It is rebuilding learn-language in Rust and React from
+      extracted business requirements only, because early results copied the old code too closely.
 
-  - name: nightwatch-cucumber
+  - name: p07
+    url: https://github.com/mucsi96/p07
+    start: "2026-04"
+    description: >
+      Single-node Kubernetes (k3s) cluster that hosts my own apps, defined in Terraform with my own modules and Helm charts.
+      Sign-in runs through Microsoft Entra; state and secrets are kept in Azure.
+
+  - name: learn-language
+    url: https://github.com/mucsi96/learn-language
+    start: "2024-01"
+    description: Language-learning app for my own use, built with Angular and Spring Boot. Now being rewritten in Rust and React.
+
+  - name: Rust and React apps
+    start: "2026"
+    description: >
+      Small apps for my own use, such as daily-news, a personal morning newspaper. AI agents write most of the Rust while I
+      learn the language. I also published delivery-skill, an agent skill for building and deploying such apps.
+
+  - name: Earlier open source libraries
     role: Maintainer
     start: "2015-05"
-    end: "2018-08"
-    description: Selenium based end-to-end testing framework incorporating Nightwatch.js and Cucumber.js.
+    end: "2022-01"
+    description: >
+      nightwatch-cucumber (end-to-end testing) and, together with another main contributor, nightwatch-api, w3c-webdriver
+      and typescript-documentation. The first three are now deprecated.
 
 volunteering:
   - organization: Thurauen Nature Center / PanEco Foundation
