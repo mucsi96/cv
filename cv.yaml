@@ -72,7 +72,7 @@ experience:
       - Worked on a microservice-based platform that automates planograms (shelf plans) in retail.
 
   - company: Elastic Wings
-    title: Web Developer
+    title: Full-Stack JavaScript Developer
     location: Budapest, Hungary
     start: "2015-07"
     end: "2015-12"
@@ -107,7 +107,7 @@ experience:
 
 education:
   - school: Eötvös Loránd University (ELTE)
-    degree: BSc in Computer Science and Engineering
+    degree: BSc in Computer Science, with honours
     location: Budapest, Hungary
     start: "2013-09"
     end: "2017-07"
@@ -116,7 +116,7 @@ education:
   - school: Other university studies
     start: "2006"
     end: "2012"
-    notes: Transportation engineering and nursing, with side jobs including gardening and paramedic work.
+    notes: Transportation engineering (not completed) and nursing, with side jobs including gardening and paramedic work.
 
 certifications:
   - name: "Microsoft Certified: Azure Fundamentals"
@@ -160,7 +160,7 @@ projects:
     start: "2026-04"
     description: >
       Single-node Kubernetes (k3s) cluster that hosts my own apps, defined in Terraform with my own modules and Helm charts.
-      Sign-in runs through Microsoft Entra; state and secrets are kept in Azure.
+      Sign-in uses Microsoft Entra; state and secrets are in Azure.
 
   - name: learn-language
     url: https://github.com/mucsi96/learn-language
@@ -178,8 +178,8 @@ projects:
     start: "2015-05"
     end: "2022-01"
     description: >
-      nightwatch-cucumber (end-to-end testing) and, together with another main contributor, nightwatch-api, w3c-webdriver
-      and typescript-documentation. The first three are now deprecated.
+      nightwatch-cucumber (end-to-end testing) and, with another main contributor, nightwatch-api, w3c-webdriver
+      and typescript-documentation. The first three are deprecated.
 
 volunteering:
   - organization: Thurauen Nature Center / PanEco Foundation
