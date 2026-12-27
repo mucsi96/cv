@@ -36,12 +36,12 @@ experience:
     start: "2020-01"
     highlights:
       - "Designing an AI solution for client advisors, currently being built as an MVP: architecture, technology choices, hosting, and coordination with the data providers."
-      - Before that, built a Spring Boot and Kafka integration on my own, now in production. It sends data to the data warehouse for analytics, for a solution that sends out opportunities.
+      - Before that, built a Spring Boot and Kafka integration for data analytics on my own, now in production.
       - Proposed microfrontends for the client advisor and e-banking area and led the working group that introduced them. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation.
       - The client advisor platform uses the runtime pattern in production to integrate about 30 components from other UBS teams.
       - Main maintainer of the guidebook for frontend developers, used across a division.
       - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
-      - Built GitLab CI pipelines shared across client advisor projects, and maintain them with the team. Our applications run on Kubernetes and Azure.
+      - Built GitLab CI pipelines shared across client advisor projects, and maintain them with the team.
       - Organised a small AI workshop in 2025 on building AI solutions and using GitHub Copilot.
 
   - company: Credit Suisse (contract via Swisslinx)
