@@ -38,14 +38,16 @@ experience:
     location: Zürich, Switzerland
     start: "2020-01"
     highlights:
-      - Proposed microfrontends for the client advisor and e-banking area and led a small working group that included e-banking and the CTO. Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation. The client advisor platform uses it in production for about 30 components from other UBS teams, and 15 teams are now adopting it.
-      - "Doing AI research since November 2026: built two prototypes and now designing an interactive AI solution, currently in development. It uses client data to support client advisors with summaries and research, so they can work more efficiently. I work on the architecture, technology choices and hosting, and coordinate with the data providers."
+      - Proposed microfrontends for the client advisor and e-banking area, and led a small working group that included e-banking and the CTO.
+      - Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation. The client advisor platform uses it in production for about 30 components from other UBS teams, and 15 teams are now adopting it.
+      - From 2021 to 2025, mostly built React features for client advisors with the team, including client opportunities, notifications, calling, analytics, and embedded reports and dashboards.
+      - "Since November 2026, doing AI research: built two prototypes and now designing an interactive AI solution, currently in development. It uses client data to support client advisors with summaries and research."
+      - Work on the architecture, technology choices and hosting of the AI solution, and coordinate with the data providers.
       - Built a Spring Boot and Kafka integration for data analytics on my own, in production for a solution with about 12,000 users.
-      - "Built React features for client advisors with the team, including client opportunities, notifications, calling, analytics, and embedded reports and dashboards."
       - Built GitLab CI pipelines shared across client advisor projects, and maintain them with the team.
       - Built an AI agent that handles commits, merges and merge requests, and contribute to the internal collection of AI agents.
       - Main maintainer of the guidebook for frontend developers, used across a division.
-      - Conducted about 20 technical interviews; many of the candidates became colleagues.
+      - Conducted about 20 technical interviews.
       - Organised a 2025 AI workshop for 6 people on AI solutions and GitHub Copilot.
     stack: [React, TypeScript, Java, Spring Boot, Kafka, GitLab CI, OpenSpec, GitHub Copilot]
 
@@ -157,8 +159,9 @@ projects:
     start: "2026-12"
     description: >
       Orchestrator in TypeScript that runs AI coding agents in small steps, each checked before it is merged. I designed
-      the process and the checks; the agents write most of the code. It is rebuilding learn-language in Rust and React from
-      extracted business requirements only, because early results copied the old code too closely.
+      the process and the checks; the agents write most of the code. Its first job, still in progress, is rebuilding
+      learn-language in Rust and React. It works from extracted business requirements only, because early results copied
+      the old code too closely.
 
   - name: p07
     url: https://github.com/mucsi96/p07
