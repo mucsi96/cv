@@ -39,7 +39,7 @@ experience:
     start: "2020-01"
     highlights:
       - Proposed microfrontends for the client advisor and e-banking area, and led a small working group that included e-banking and the CTO.
-      - Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation. The client advisor platform uses it in production for about 30 components from other UBS teams, and 15 teams are now adopting it.
+      - Developed the build-time and later the runtime integration pattern with colleagues, and wrote the documentation. The client advisor platform uses it in production for about 44 components from about 25 teams.
       - From 2021 to 2025, mostly built React features for client advisors with the team, including client opportunities, notifications, calling, analytics, and embedded reports and dashboards.
       - "Since November 2026, doing AI research: built two prototypes and now designing an interactive AI solution, currently in development. It uses client data to support client advisors with summaries and research."
       - Work on the architecture, technology choices and hosting of the AI solution, and coordinate with the data providers.
